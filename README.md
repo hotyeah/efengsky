@@ -310,6 +310,7 @@ efengsky 完全免费、核心功能不锁，也不会弹窗要打赏。如果�
 | <img src="docs/donate/alipay.jpg" alt="支付宝收款码" width="260" /> | <img src="docs/donate/wechat.jpg" alt="微信收款码" width="260" /> |
 
 > 扫码时请核对收款人姓名，谨防扫错。感谢每一份支持，也欢迎直接点个 Star ⭐。
+> 可以为你定制开发你想要的功能，请联系我QQ；21025793
 
 ## 参与贡献
 
