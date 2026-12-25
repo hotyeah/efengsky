@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.wrangler/
+*.log
+.DS_Store
+
+# 本地环境变量与密钥
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+
+# 本地生产配置（含真实 Cloudflare 资源 ID，不提交）
+wrangler.prod.toml
+worker/wrangler.prod.toml
+
+# 业务数据备份 / 本地数据库文件
+backups/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# 内部文档
+GEMINI.md
+OPENSOURCE_NOTES.md

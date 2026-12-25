@@ -1,0 +1,14 @@
+name = "efengsky-backup"
+main = "index.ts"
+compatibility_date = "2026-11-20"
+
+# 与 Pages 项目共享同一个 D1 数据库
+# database_name / database_id 需与根目录 wrangler.toml 保持一致
+[[d1_databases]]
+binding = "DB"
+database_name = "efengsky-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# 每天 UTC 19:00（北京时间 03:00）自动生成一份完整快照
+[triggers]
+crons = ["0 19 * * *"]

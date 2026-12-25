@@ -1,0 +1,13 @@
+# Cloudflare Pages 项目配置（模板）
+# 部署到 Cloudflare 前，请替换为属于你自己的资源信息：
+#   1. name：Pages 项目名（全球唯一，建议改成自己的名字，如 my-erp）
+#   2. database_name / database_id：执行 `npx wrangler d1 create <数据库名>` 后按返回结果填写
+# 本地开发（npm run dev）使用本地模拟 D1，无需真实 database_id 也能运行
+name = "efengsky"
+compatibility_date = "2026-11-20"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "efengsky-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
